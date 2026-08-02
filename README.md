@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Ahnaf Akib Tanim 👋
 
-<!--
-**Ahnaf-Akib-Tanim/Ahnaf-Akib-Tanim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE @ BUET
 
-Here are some ideas to get you started:
+💡 Interests
+• Machine Learning
+• Deep Learning
+• Competitive Programming
+• Systems Programming
+• Backend Development
+• AI Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Currently
+• Working on multiple ML/DL research papers
+• Participating in Deep Learning Sprints
+• Building AI & backend projects
+
+🏆 Competitive Programming
+• Codeforces
+• LeetCode
+• AtCoder
+
+🛠 Tech Stack
+
+📌 Featured Projects
+
+📫 Connect
+GitHub | LinkedIn | Email

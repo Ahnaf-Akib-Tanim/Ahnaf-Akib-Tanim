@@ -29,7 +29,7 @@
 
 </p>
 
-![](https://komarev.com/ghpvc/?username=Ahnaf-Akib-Tanim&style=for-the-badge)
+
 
 </div>
 

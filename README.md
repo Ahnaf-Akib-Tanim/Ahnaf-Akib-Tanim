@@ -78,11 +78,10 @@
 
 # 🏆 Competitive Programming
 
-- 💙 Codeforces
-- 🟠 LeetCode
-- 🔴 AtCoder
-
-*(Add your profile links once you're ready.)*
+I actively participate in competitive programming on **Codeforces**, where I continuously improve my algorithmic thinking and problem-solving skills by competing in rated contests.
+<a href="https://codeforces.com/profile/Ahnaf_Akib_Tanim">
+<img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
 
 ---
 
